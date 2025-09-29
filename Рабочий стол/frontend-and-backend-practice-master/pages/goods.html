@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang = "ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Каталог товаров</title>
+        <link rel="stylesheet" href="../style/styles.css">
+    </head>
+    <body>
+        <!-- Изменение: Заменили div на семантические теги -->
+        <div class="page-container">
+            <header class="header"> <!-- Было: <div class="header"> -->
+                <h1>Ниже будут представлены доступные товары!</h1> <!-- Добавили заголовок для семантики -->
+            </header>
+
+            <nav class="nav"> <!-- Было: <div class="nav"> -->
+                <ul class="nav-list">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news.html">Новости</a></li>
+                    <li class="nav-item"><a class="nav-link" href="practices.html">Практики</a></li> 
+                    <li class="nav-item"><a class="nav-link" href="goods.html">Товары</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        <main class="content">
+                <h2 class="section-title">Товары</h2>
+            <div class="goodsbox">
+                <div class="goods">
+                    <img class="goods-image" src="../images/goods1.jpg" alt="Мышка">
+                    <h3 class="goods-name">Мышка</h3>
+                    <p class="goods-price">3000 рублей</p>
+                    <button class="goods-button">Добавить в корзину</button>
+                </div>
+                <div class="goods">
+                    <img class="goods-image" src="../images/goods2.webp" alt="Клавиатура">
+                    <h3 class="goods-name">Клавиатура</h3>
+                    <p class="goods-price">5000 рублей</p>
+                    <button class="goods-button">Добавить в корзину</button>
+                </div>
+                <div class="goods">
+                    <img class="goods-image" src="../images/goods3.jpg" alt="Наушники">
+                    <h3 class="goods-name">Наушники</h3>
+                    <p class="goods-price">1000 рублей</p>
+                    <button class="goods-button">Добавить в корзину</button>
+                </div>
+            </div>
+        </main>
+        <footer class="footer"> <!-- Было: <div class="footer"> -->
+                <p>Футер</p> <!-- Добавили параграф для семантики -->
+            </footer> 
+    </body>
+</html>

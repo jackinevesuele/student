@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang = "ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Новостной форум</title>
+        <link rel="stylesheet" href="../style/styles.css">
+    </head>
+    <body>
+        <!-- Изменение: Заменили div на семантические теги -->
+        <div class="page-container">
+            <header class="header"> <!-- Было: <div class="header"> -->
+                <h1>Предлагаем вам большое разнообразие новостей!</h1> <!-- Добавили заголовок для семантики -->
+            </header>
+
+            <nav class="nav"> <!-- Было: <div class="nav"> -->
+                <ul class="nav-list">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="news.html">Новости</a></li>
+                    <li class="nav-item"><a class="nav-link" href="practices.html">Практики</a></li> 
+                    <li class="nav-item"><a class="nav-link" href="goods.html">Товары</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+            
+        <main class="content">
+            <div class="newsbox">
+                <h2 class="section-title">Новости</h2>
+                <article class="news">
+                    <header class="news-header">
+                        <h2 class="news-title">Заголовок новости 1</h2>
+                        <p class="news-date">Дата публикации: 01.01.2025</p>
+                    </header>
+                    <p class="news-text">Текст новости 1. Мы рады сообщить о запуске нового проекта, который изменит подход к веб-разработке. Проект включает в себя современные технологии и инновационные решения.</p>
+                </article>
+                <article class="news">
+                    <header class="news-header">
+                    <h2 class="news-title">Заголовок новости 2</h2>
+                    <p class="news-date">Дата публикации: 01.01.2025</p>
+                    </header>
+                    <p class="news-text">ААААААААААА</p>
+                </article>
+                <article class="news">
+                    <header class="news-header">
+                    <h2 class="news-title">Заголовок новости 3</h2>
+                    <p class="news-date">Дата публикации: 01.01.2025</p>
+                    </header>
+                    <p class="news-text">ААААААААААА</p>
+                </article>
+            </div>
+        </main> 
+        <footer class="footer"> <!-- Было: <div class="footer"> -->
+                <p>Футер</p> <!-- Добавили параграф для семантики -->
+            </footer> 
+    </body>
+</html>
